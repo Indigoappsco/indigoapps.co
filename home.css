@@ -423,3 +423,16 @@ footer a:hover{color:var(--purple)}
     padding:8px 9px;
   }
 }
+
+/* Compact app cards and accessible store-icon links */
+.grid{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid .card{min-height:0;padding:18px 20px;border-radius:20px}
+.grid .top{gap:12px}
+.grid .icon{width:60px;height:60px;flex:0 0 60px;border-radius:16px}
+.grid .desc{margin:12px 0 12px;line-height:1.5}
+.storeButtons{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;align-items:center}
+.storeIcon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:0 0 44px;background:#fff;border:1px solid rgba(75,0,130,.16);border-radius:12px;box-shadow:0 3px 9px rgba(75,0,130,.06);transition:transform .16s ease,border-color .16s ease}
+.storeIcon svg{width:24px;height:24px;display:block}
+.storeIcon:hover{transform:translateY(-2px);border-color:rgba(75,0,130,.5)}
+.storeIcon:focus-visible{outline:2px solid #4B0082;outline-offset:3px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.grid .card{padding:16px}.grid .icon{width:54px;height:54px;flex-basis:54px;border-radius:14px}.grid .desc{margin:10px 0 12px}}
